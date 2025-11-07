@@ -1,0 +1,5 @@
+mobile\base\BaseTest.class
+mobile\tests\ActivityTransitionTest.class
+mobile\pages\HomePage.class
+mobile\pages\AnimationPage.class
+mobile\pages\ActivityTransitionPage.class

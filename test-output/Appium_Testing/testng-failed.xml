@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Appium_Testing]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="ActivityTransitionTest(failed)">
+    <classes>
+      <class name="calculator.tests.Test1">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testAddition"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- calculator.tests.Test1 -->
+    </classes>
+  </test> <!-- ActivityTransitionTest(failed) -->
+</suite> <!-- Failed suite [Appium_Testing] -->
